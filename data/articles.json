@@ -1,5 +1,194 @@
 [
   {
+    "id": "9aeab8bbf1ea",
+    "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
+    "url": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
+    "source": "Wired AI",
+    "date": "2026-11-23T17:52:56+00:00",
+    "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple?",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "02839082ff9f",
+    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+    "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+    "source": "MIT Tech Review",
+    "date": "2026-11-23T17:36:08+00:00",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentience and moral&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "8425a12bb072",
+    "title": "Jensen Huang Is Back as Nvidia CEO",
+    "url": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
+    "source": "Wired AI",
+    "date": "2026-11-23T14:27:35+00:00",
+    "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "ddd88f7c0c0c",
+    "title": "2026 Holiday Gift Guide for Librarians and Book Lovers",
+    "url": "https://americanlibrariesmagazine.org/2026/11/23/2026-holiday-gift-guide-for-librarians-and-book-lovers/?utm_source=rss&utm_medium=rss&utm_campaign=2026-holiday-gift-guide-for-librarians-and-book-lovers",
+    "source": "American Libraries",
+    "date": "2026-11-23T14:00:53+00:00",
+    "summary": "$10 or less &#160; Lab Coat of Library Science Embroidered Patch ($6) This embroidered iron-on patch from librarycatdesigns on Etsy features the unofficial lab coat of library science: the cardigan. It also highlights other tools of the trade, such as books, reading glasses, and golf pencils. Librarians and library workers can show off this clever &#8230; Continue reading 2026 Holiday Gift Guide for Librarians and Book Lovers &#8594; The post 2026 Holiday Gift Guide for Librarians and Book Lover…",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "38eb59f15c27",
+    "title": "Nvidia Is Powering Brain-Computer Interfaces Now",
+    "url": "https://www.wired.com/story/nvidia-is-powering-brain-computer-interfaces-now/",
+    "source": "Wired AI",
+    "date": "2026-11-23T13:11:48+00:00",
+    "summary": "Brain-computer interface company Paradromics is using Nvidia’s computing hardware and software to process brain data.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "92effb5a3302",
+    "title": "Submit Your Questions: Will Anyone Keep You Safe From AI?",
+    "url": "https://www.wired.com/story/livestream-will-anyone-keep-us-safe-from-ai/",
+    "source": "Wired AI",
+    "date": "2026-11-23T12:00:00+00:00",
+    "summary": "Experts agree that AI, in one way or another, poses real danger. Will the industry do anything about it? Join our livestream on December 2 to hear your questions answered.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "c82dcfbd0de1",
+    "title": "States Sue SpaceX Over Grok Deepfakes",
+    "url": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/",
+    "source": "Wired AI",
+    "date": "2026-11-23T11:00:00+00:00",
+    "summary": "The attorneys general of Oregon and Virginia are suing several of Elon Musk’s companies, alleging they implemented weak safeguards against sexualized imagery of real people, including children.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "770ea247b249",
+    "title": "Goodbye, World: The End of Programmers",
+    "url": "https://www.wired.com/story/goodbye-world-the-end-of-programmers/",
+    "source": "Wired AI",
+    "date": "2026-11-23T10:00:00+00:00",
+    "summary": "The last thing you should ever read—and the last thing I may ever write—about the craft of coding.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "d3dde3688e29",
+    "title": "ERA: Embed, Route, Adapt for Cold-Start Cross-Model Latent Retrieval",
+    "url": "https://arxiv.org/abs/2611.26919",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.26919v1 Announce Type: new Abstract: Production retrieval systems are tied to the embedding model that indexed their corpus. Moving queries to a different encoder normally requires re-embedding the whole corpus, and at cold start there are no query logs while every document embedded by the new encoder incurs an API or compute cost. We present ERA (Embed, Route, Adapt), a system for cold-start cross-model latent retrieval. ERA spends a small anchor budget on maximally informative docum…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "78899b82a94a",
+    "title": "Leader Finding: A New Variation of Expert Finding in Community Question Answering",
+    "url": "https://arxiv.org/abs/2611.26921",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.26921v1 Announce Type: new Abstract: Expert finding ranks people by their knowledge of a given topic. Many job positions need more than topical expertise, and a team leader is a clear case. A suitable leader knows the technical areas of the project without being overqualified, has strong managerial knowledge, and communicates well with the team. We study the leader finding problem, where the query is a project and a team and the output is a ranked list of candidate leaders. We model t…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "68537d7104be",
+    "title": "Deep Cross-Division Network for Product-and-Ratio Feature Interactions in Industrial Ranking",
+    "url": "https://arxiv.org/abs/2611.27514",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.27514v1 Announce Type: new Abstract: Learning effective feature interactions is essential for industrial recommender systems. DCN and DCNv2 efficiently automate polynomial feature crossing. However, their cross layers construct interactions using only non-negative integer powers of the input features, with the maximum degree controlled by network depth. Consequently, they cannot directly represent the reciprocal terms required for ratios, rates, and normalized counts unless such featu…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "19a3b30fe289",
+    "title": "Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search",
+    "url": "https://arxiv.org/abs/2611.27910",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.27910v1 Announce Type: new Abstract: Business data systems must determine whether records refer to the same entity and retrieve records satisfying requests whose decisive properties are implicit. As agents act on these records, both tasks require auditable reasons. Dense embeddings perform well but offer opaque coordinates, cannot be filtered by meaning, and require corpus re-encoding to add new properties. We propose interpretable embeddings built from decision columns: each column s…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "0263b6cc996b",
+    "title": "Explicit Style Extraction for Personalized Long-Form Text Generation",
+    "url": "https://arxiv.org/abs/2611.27211",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.27211v1 Announce Type: cross Abstract: Personalized long-form generation asks a language model to write new text the way a specific user would. The standard recipe, retrieval-augmented generation, places a few of the user's past texts in the prompt but leaves the model to decide what to take from them. We introduce StylePrism, a taxonomy of 28 stylistic aspects in seven categories, and SP-Refine, an inference-time method that makes style extraction an explicit step: the model first fi…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "bc0fab877c10",
+    "title": "Which Dwarf Is This? Doppeldwarf-306 and Near-Identical Instance Retrieval",
+    "url": "https://arxiv.org/abs/2611.27490",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.27490v1 Announce Type: cross Abstract: Most established instance-retrieval benchmarks emphasise landmarks; small sculptures from visually similar series offer a complementary challenge. We introduce Doppeldwarf-306: 1,691 openly licensed photographs of 306 bronze dwarf statues in Wroc{\\l}aw, Poland, many made in themed series that share one style, with the photographer of each image recorded. With no training, nearest-neighbour search over frozen DINOv2 features names the right statue…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "bad83f37b985",
+    "title": "Pre-Crawl Prioritization and Seed Classification for Large-Scale Web Archiving",
+    "url": "https://arxiv.org/abs/2611.27743",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.27743v1 Announce Type: cross Abstract: Pre-crawl prioritization systems decide which pages to fetch first before indexing, aiming to improve crawl efficiency and coverage. Existing approaches based on page popularity and relevance are unsuited to web-archival crawlers that prioritize comprehensive coverage over selective retrieval. We explore prioritization techniques tailored to web archival operations using URL lexical analysis, dynamic domain reputation systems, and HTTP response a…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "f5867767e7ee",
+    "title": "DiTraR: Diverse Scorers and Transcript-Guided Re-ranking for Video Corpus Moment Retrieval",
+    "url": "https://arxiv.org/abs/2611.27931",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.27931v1 Announce Type: cross Abstract: Video corpus moment retrieval asks a system to find, in a large collection of untrimmed videos with subtitles, the video and the time interval that a natural-language query describes. We find that most top-ranked errors of a strong corpus-level scorer come from choosing the wrong video, not from imprecise boundaries, and that re-weighting the evidence the scorer already uses does not fix them. We present DiTraR, which addresses video selection fr…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "734273da07ea",
+    "title": "Tokens are All You Need: Dual-purpose Semantic IDs for Achieving LLM-Level I/O Efficiency in recommendation systems",
+    "url": "https://arxiv.org/abs/2607.24865",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2607.24865v2 Announce Type: replace Abstract: Large-scale recommendation systems face \"Memory Wall\" bottlenecks due to massive, dense embedding tables. While generative retrieval uses discrete tokens for IDs, high-dimensional context still relies on inefficient dense formats. Inspired by computer vision data compression, we propose Dual-purpose Semantic IDs to achieve LLM-level I/O efficiency. Our methodology uses hierarchical quantization to condense continuous embeddings into discrete Se…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "c02bcb0780c1",
+    "title": "TS-GEAR: Taobao Shangou GEnerative Ad Retrieval",
+    "url": "https://arxiv.org/abs/2611.12180",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.12180v2 Announce Type: replace Abstract: On-demand delivery platforms such as DoorDash and Uber Eats impose a constraint absent in traditional e-commerce: merchants beyond the user's delivery range are invalid candidates rather than merely low-ranked. Generative retrieval has recently shown strong potential in large-scale retrieval systems. Adapting it to this setting, however, poses three challenges. First, existing semantic IDs encode geography only as a soft signal, so reachability…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "904cf829e7c1",
+    "title": "GAAMA: Graph Augmented Associative Memory for Agents",
+    "url": "https://arxiv.org/abs/2603.27910",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2603.27910v4 Announce Type: replace-cross Abstract: AI agents that talk with users across many sessions need long-term memory to stay coherent and personalized. Existing approaches use either flat retrieval-augmented generation (RAG) that ignores how memories connect, or entity-centric knowledge graphs. Entity-centric graphs split each message into separate triples, which loses its context, and in conversations the speakers become hubs linked to almost every message, so propagation through…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "170dc813fa2c",
+    "title": "STARK: Moving towards Personalized Agents That Truly Learn and Remember",
+    "url": "https://arxiv.org/abs/2611.25705",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.25705v2 Announce Type: replace-cross Abstract: Long-term memory is essential for personalized agentic systems that interact with users over long time periods, yet current architectures only capture what happened while leaving the reasoning of why it happened to be derived later by underlying LLMs. These events can, however, convey not only what a user experienced but also how that experience shaped their behavioral patterns. We introduce STARK, a dual-graph memory architecture which t…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "fa593265415e",
+    "title": "A Framework for AI-Ready Data in Earth and Environmental Science",
+    "url": "https://arxiv.org/abs/2611.27313",
+    "source": "arXiv: Digital Libraries",
+    "date": "2026-11-23T05:00:00+00:00",
+    "summary": "arXiv:2611.27313v1 Announce Type: new Abstract: Artificial intelligence (AI), specifically machine learning (ML), is increasingly integral to Earth and environmental research, yet the suitability of current research data infrastructures for supporting AI workflows remains poorly defined. While the FAIR principles provide a foundation for scientific data management, they do not explicitly address several requirements arising when datasets are used for training, evaluating, and deploying AI models…",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "31c336541238",
     "title": "Banks Have Had It Up to Here With Your AI Agent",
     "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
