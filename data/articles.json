@@ -1,5 +1,59 @@
 [
   {
+    "id": "9336a8c017b0",
+    "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
+    "url": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
+    "source": "Wired AI",
+    "date": "2026-11-24T17:44:53+00:00",
+    "summary": "The reinstated Nvidia CEO acknowledged violating the company’s code of conduct and said he had made some “very serious personal mistakes.”",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "4cccc58426de",
+    "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
+    "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
+    "source": "Wired AI",
+    "date": "2026-11-24T16:00:00+00:00",
+    "summary": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "4e5e2a0b7ee3",
+    "title": "“The job I eventually will have has not been invented yet”: Reflections on Being an IT Specialist and Librarian",
+    "url": "https://blogs.loc.gov/thesignal/2026/11/barak-stussman/",
+    "source": "LOC Signal",
+    "date": "2026-11-24T15:19:32+00:00",
+    "summary": "Today’s guest post is from Barak Stussman, an IT Specialist at the Library of Congress. Barak has worked at the Library of Congress for the past 28 years, supporting both information technology colleagues and librarians. As Barak nears his retirement, he reflects on his background, his unique path at the Library, and on what belonging means to him.",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "22d7270e7a58",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "source": "MIT Tech Review",
+    "date": "2026-11-24T15:15:16+00:00",
+    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "e611b2aebab8",
+    "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving",
+    "url": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/",
+    "source": "Wired AI",
+    "date": "2026-11-24T10:45:00+00:00",
+    "summary": "Young people anxious about their futures say they’re increasingly frustrated with their pro-AI parents. They’re worried it’s going to make holiday gatherings very tense.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "1a4db0a69568",
+    "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
+    "url": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
+    "source": "Wired AI",
+    "date": "2026-11-24T10:15:00+00:00",
+    "summary": "It will take mathematicians months to understand the “alien” 17-million-line solution an Anthropic researcher produced for the Riemann hypothesis.",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "9aeab8bbf1ea",
     "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
     "url": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
