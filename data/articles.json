@@ -1,5 +1,140 @@
 [
   {
+    "id": "40603fc3c1ac",
+    "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+    "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+    "source": "Wired AI",
+    "date": "2026-11-26T10:51:27+00:00",
+    "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "121847ee6149",
+    "title": "Learning the Platform, Not the Learner: Sequencing Shortcuts in the Offline Evaluation of Educational Recommender Systems and LLM Rankers",
+    "url": "https://arxiv.org/abs/2611.33240",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.33240v1 Announce Type: new Abstract: Educational recommenders are usually compared offline, by how well they predict the next activity in logs of tutoring systems, learning applications and MOOCs, where the next activity is largely decided by the platform: teachers assign problem sets, tutors draw problems until mastery, engines select questions. On eight public datasets from five platforms, we compare four structural predictors, which use nothing about the learner beyond the last act…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "ac9bb804c79b",
+    "title": "Multi-Modal Causal Disentanglement for Multi-Domain Sequential Audio Recommendation",
+    "url": "https://arxiv.org/abs/2611.33628",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.33628v1 Announce Type: new Abstract: Modern music platforms expose users to heterogeneous audio content domains such as songs, playlists, and podcasts. Multi-domain sequential recommendation (MDSR) seeks to exploit such cross-domain behavior, yet two obstacles persist in practice. First, joint optimization across heterogeneous domains is prone to negative transfer, with high-traffic domains dominating the shared parameter space and suppressing weaker domains. Second, conventional ID-b…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "48380b97f740",
+    "title": "Structure-Aware Multimodal Retrieval Under Data Scarcity, Privacy Constraints and Out-of-Domain Content",
+    "url": "https://arxiv.org/abs/2611.33649",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.33649v1 Announce Type: new Abstract: Purpose: Figure retrieval from reference atlases in expert domains like forensic pathology, dentistry and geology must work without labels or training pairs, on content that often cannot leave local hardware, and on images outside the training data of image-text encoders. This work proposes a structure-aware pipeline that satisfies all three, retrieving figures through the page structure recovered by layout geometry and a local open-weight 8B VLM. …",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "67fd08930e31",
+    "title": "OneQuery: Unified Sequence-to-Structure Generation for Multilingual E-commerce Query Understanding",
+    "url": "https://arxiv.org/abs/2611.33653",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.33653v1 Announce Type: new Abstract: Multilingual e-commerce search requires robust query understanding to convert cross-lingual user queries with varied linguistic patterns into standardized semantic representations that support retrieval and ranking. However, traditional Query Understanding systems suffer from error accumulation, separately optimized subtasks that ignore their mutual correlations, and high maintenance costs. To address these issues, this paper proposes OneQuery, a u…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "ed60606a5a1b",
+    "title": "Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented Generation",
+    "url": "https://arxiv.org/abs/2611.33890",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.33890v1 Announce Type: new Abstract: Federated retrieval-augmented generation retrieves evidence from distributed corpora. However, broadcasting queries to all clients increases the retrieval burden and query exposure. We present Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented Generation (PACS-FedRAG), an online selector that takes into account perturbed semantic profiles along with evidence feedback, latency, payload cost, and exploration. In a ten-client se…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "80f404d8b5e7",
+    "title": "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation",
+    "url": "https://arxiv.org/abs/2611.33497",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.33497v1 Announce Type: cross Abstract: Retrieval-augmented generation (RAG) typically optimises evidence selection for semantic relevance, whereas compliance-sensitive long-form generation also requires evidence supporting explicit structural obligations. Semantically relevant retrieval may therefore omit information needed for mandatory downstream clauses. We propose Constraint-Aligned RAG (CA-RAG), a retrieval-conditioning framework that augments section-specific queries with ontolo…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "3bc80dadb3c3",
+    "title": "Community Notes Across Platforms: Evaluating the Feasibility of Re-using Crowd-sourced Context Notes",
+    "url": "https://arxiv.org/abs/2611.33546",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.33546v1 Announce Type: cross Abstract: Crowdsourced fact-checking systems such as Community Notes can provide useful context for misleading content. Producing and rating new notes on such systems requires substantial contributor effort. However, the resulting context is typically confined to the post and platform for which it was created. We ask whether already-vetted notes can be reused when the same claims recur across posts and platforms. To investigate this question, we construct …",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "0d908566d4b6",
+    "title": "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
+    "url": "https://arxiv.org/abs/2611.33627",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.33627v1 Announce Type: cross Abstract: The emerging Agentic Web forms a multi-agent ecosystem: a decentralized service market where the user agent selects which content agents to query from their submitted profiles, before seeing any documents. Profiles therefore become a new target of optimization. Existing Generative Engine Optimization studies how a single supplier rewrites documents the engine can already retrieve, to improve their citation. In the Agentic Web, multiple content ag…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "4219a45ea600",
+    "title": "KGBridge: Knowledge-Guided Prompt Learning for Non-overlapping Cross-Domain Recommendation",
+    "url": "https://arxiv.org/abs/2511.02181",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2511.02181v2 Announce Type: replace Abstract: Knowledge Graphs (KGs) provide structured relational information, offering a unified semantic foundation for cross-domain recommendation (CDR). Integrating symbolic knowledge with interactions enriches representations, supports reasoning, and enhances interpretability. However, existing methods face three major challenges: (C1) sensitivity to KG sparsity and popularity bias, (C2) reliance on overlapping users for domain alignment, and (C3) insu…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "e06246a1e1cc",
+    "title": "NSFL: A Post-Training Neuro-Symbolic Fuzzy Logic Framework for Boolean Operators in Neural Embeddings",
+    "url": "https://arxiv.org/abs/2604.10604",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2604.10604v2 Announce Type: replace Abstract: Standard dense retrievers have no native mechanism for multi-atom logical constraints. We introduce Neuro-Symbolic Fuzzy Logic (NSFL), a training-free framework that brings fuzzy-logical structure to neural embedding spaces through a first-order finite-difference treatment of similarity. NSFL anchors logical operations on zero-order atomic scores while steering with Neuro-Symbolic Deltas (NS-Delta) -- the marginal semantic contributions induced…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "baf33f2e050a",
+    "title": "VulCPE: Context-Aware Cybersecurity Vulnerability Retrieval and Management",
+    "url": "https://arxiv.org/abs/2505.13895",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2505.13895v2 Announce Type: replace-cross Abstract: The dynamic landscape of cybersecurity demands precise and scalable solutions for vulnerability management in heterogeneous systems, where configuration-specific vulnerabilities are often misidentified due to inconsistent data in databases like the National Vulnerability Database (NVD). Inaccurate Common Platform Enumeration (CPE) data in NVD further leads to false positives and incomplete vulnerability retrieval. Informed by our systemat…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "d3c81ba15db6",
+    "title": "Can Large Language Models Estimate the Likely Technological Impact of Scientific Research? Evidence from Biotechnology",
+    "url": "https://arxiv.org/abs/2611.34300",
+    "source": "arXiv: Digital Libraries",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.34300v1 Announce Type: new Abstract: This study provides large-scale empirical evidence about whether large language model (LLM)-based assessments of the likely technological impact of scientific publications are associated with their patent-based impact. Using Lens.org, we constructed a biotechnology dataset of 107,615 papers published between 1980 and 2015 with their patent citation counts. We used GPT-5-mini, Qwen-Flash, and DeepSeek-V3.2 to estimate papers technological impact and…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "78423f7d8fc4",
+    "title": "Is Sara Omar the true author of D{\\o}devaskeren (The Dead Washer)? Authorship attribution in Danish literature",
+    "url": "https://arxiv.org/abs/2611.34131",
+    "source": "arXiv: Digital Libraries",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.34131v1 Announce Type: cross Abstract: The bestseller D{\\o}devaskeren (The Dead Washer) was published in 2017 under the name Sara Omar. A Danish colleague has suggested that the novel may have been written by another author, possibly Mads Peder Nordbo. To investigate this authorship question, four authorship attribution methods were applied, namely Delta, intertextual distance, Nearest Shrunken Centroids (NSC), and na\\\"ive Bayes. Using various parameter settings, these approaches cons…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "7c516422bec2",
+    "title": "How resampling method can help us: Improving the Delta model",
+    "url": "https://arxiv.org/abs/2611.34137",
+    "source": "arXiv: Digital Libraries",
+    "date": "2026-11-26T05:00:00+00:00",
+    "summary": "arXiv:2611.34137v1 Announce Type: cross Abstract: Delta has been successfully employed as an authorship attribution method in various contexts, although its effectiveness is not always perfect. Since it is based on the most frequent words, its results can be readily interpreted and explained in plain English. In this study, we propose improving its performance by applying a resampling method to the selected stylistic features. The results show that this approach increases the accuracy of the mod…",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "b9e7be83e253",
     "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
     "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
