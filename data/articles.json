@@ -1,5 +1,194 @@
 [
   {
+    "id": "f3352da593e7",
+    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+    "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+    "source": "Wired AI",
+    "date": "2026-12-01T20:42:45+00:00",
+    "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "a9c23dd0a010",
+    "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+    "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+    "source": "Wired AI",
+    "date": "2026-12-01T17:35:16+00:00",
+    "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "2eefef561347",
+    "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+    "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+    "source": "Wired AI",
+    "date": "2026-12-01T16:08:37+00:00",
+    "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "a3190c09669c",
+    "title": "Building the next cognitive network",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-01T15:00:00+00:00",
+    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "2d28ed2589cd",
+    "title": "2026 Year in Review",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/2026-year-in-review/?utm_source=rss&utm_medium=rss&utm_campaign=2026-year-in-review",
+    "source": "American Libraries",
+    "date": "2026-12-01T14:00:52+00:00",
+    "summary": "ALA celebrates sesquicentennial October marked the 150th anniversary of the American Library Association’s founding, but there was no shortage of festivities throughout the year. American Libraries’ May issue featured interviews with trailblazing ALA leaders and highlighted 55 moments from the past century and a half that redefined librarianship. ALA’s Annual Conference and Exhibition in Chicago, &#8230; Continue reading 2026 Year in Review &#8594; The post 2026 Year in Review appeared first on …",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "6ad4f565ace7",
+    "title": "On the Digital Campaign Trail: An Interview with Cassie Vaden, AHHA Intern",
+    "url": "https://blogs.loc.gov/thesignal/2026/12/on-the-digital-campaign-trail-an-interview-with-cassie-vaden-ahha-intern/",
+    "source": "LOC Signal",
+    "date": "2026-12-01T14:00:02+00:00",
+    "summary": "In this interview, Cassie Vaden recounts her experience working with the Web Archiving Section as an Archives, History and Heritage Advanced (AHHA) Intern. She describes what sparked her interest in digital preservation, what she’s learned about web archiving, and what it was like working with a web archives data set.",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "be7a26125d21",
+    "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+    "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+    "source": "Wired AI",
+    "date": "2026-12-01T14:00:00+00:00",
+    "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "b7954fb995f2",
+    "title": "Authors Discuss Being Banned, Part 1: Patricia McCormick and Stephen Chbosky",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/authors-discuss-being-banned-part-1-patricia-mccormick-and-stephen-chbosky/?utm_source=rss&utm_medium=rss&utm_campaign=authors-discuss-being-banned-part-1-patricia-mccormick-and-stephen-chbosky",
+    "source": "American Libraries",
+    "date": "2026-12-01T13:59:07+00:00",
+    "summary": "Behind each title is an author being professionally—and sometimes personally—targeted for the stories they have chosen to share. These works usually amplify marginalized voices such as abuse victims or those within the LGBTQ+ community. American Libraries spoke with five authors on the Top 11 Most Challenged Books of 2025 list included in the report to &#8230; Continue reading Authors Discuss Being Banned, Part 1: Patricia McCormick and Stephen Chbosky &#8594; The post Authors Discuss Being Bann…",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "ebd0ca0227ef",
+    "title": "Authors Discuss Being Banned, Part 2: Malinda Lo, Ellen Hopkins, and Jennifer L. Armentrout",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/on-being-banned-part-2-malinda-lo-ellen-hopkins-jennifer-armentrout/?utm_source=rss&utm_medium=rss&utm_campaign=on-being-banned-part-2-malinda-lo-ellen-hopkins-jennifer-armentrout",
+    "source": "American Libraries",
+    "date": "2026-12-01T13:58:38+00:00",
+    "summary": "Behind each title is an author being professionally—and sometimes personally—targeted for the stories they have chosen to share. These works usually amplify marginalized voices such as abuse victims or those within the LGBTQ+ community. American Libraries spoke with five authors on the Top 11 Most Challenged Books of 2025 list included in the report to &#8230; Continue reading Authors Discuss Being Banned, Part 2: Malinda Lo, Ellen Hopkins, and Jennifer L. Armentrout &#8594; The post Authors Dis…",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "d4354a667782",
+    "title": "A Life Overseas",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/a-life-overseas/?utm_source=rss&utm_medium=rss&utm_campaign=a-life-overseas",
+    "source": "American Libraries",
+    "date": "2026-12-01T13:56:40+00:00",
+    "summary": "In August, the International Relations Committee (IRC) of the American Library Association’s Core: Leadership, Infrastructure, Futures division hosted a webinar on international librarianship, convening two library professionals with far-flung work experience to talk about what it’s like to build a career abroad. Moderated by Bill McIntire, IRC vice chair and data assessment director at Dayton &#8230; Continue reading A Life Overseas &#8594; The post A Life Overseas appeared first on American Li…",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "dc2545bfcda9",
+    "title": "Pokémon Evolves",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/pokemon-evolves/?utm_source=rss&utm_medium=rss&utm_campaign=pokemon-evolves",
+    "source": "American Libraries",
+    "date": "2026-12-01T13:54:15+00:00",
+    "summary": "“Word has already spread with our new 6th-graders that I am the Pokémon Club leader,” says Karyn Lewis, MPJH teacher-librarian. “I’ve had several who have stopped by the library to say, ‘Is it time to sign up for Pokémon Club yet?’” MPJH’s 30-member club is one of more than 1,000 hatched since October 2025 via &#8230; Continue reading Pokémon Evolves &#8594; The post Pokémon Evolves appeared first on American Libraries Magazine.",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "472beb4b463a",
+    "title": "Newsmaker: Walter Mosley",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/newsmaker-walter-mosley/?utm_source=rss&utm_medium=rss&utm_campaign=newsmaker-walter-mosley",
+    "source": "American Libraries",
+    "date": "2026-12-01T13:52:27+00:00",
+    "summary": "Why was Parishioner released as an ebook in 2012, and why is it coming out in print now? When I wrote Parishioner, nobody was interested. I think it predated a style of crime writing that’s very popular now but wasn’t then. So if I wanted to get it out there, I had to do it &#8230; Continue reading Newsmaker: Walter Mosley &#8594; The post Newsmaker: Walter Mosley appeared first on American Libraries Magazine.",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "d1212187b9d8",
+    "title": "By the Numbers: Medical Libraries",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/by-the-numbers-medical-libraries/?utm_source=rss&utm_medium=rss&utm_campaign=by-the-numbers-medical-libraries",
+    "source": "American Libraries",
+    "date": "2026-12-01T13:50:59+00:00",
+    "summary": "440 million Number of annual users of Medline Plus, the National Library of Medicine’s (NLM) consumer health information website. NLM—composed of 8,800 academic health science libraries, hospital and public libraries, and community organizations—is the largest medical library in the world. 3&#8217;7&#8243; Length of the tamping iron that pierced railroad foreman Phineas Gage’s skull in 1848. &#8230; Continue reading By the Numbers: Medical Libraries &#8594; The post By the Numbers: Medical Libra…",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "0f77e6a1a599",
+    "title": "Collection Direction",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/collection-direction/?utm_source=rss&utm_medium=rss&utm_campaign=collection-direction",
+    "source": "American Libraries",
+    "date": "2026-12-01T13:48:40+00:00",
+    "summary": "Collection Management Basics, 8th edition By Margaret Zarnosky Saponaro, John Novak, and G. Edward Evans This foundational read is essential for students as well as a useful reference for seasoned professionals. The information within this primer runs the collections gamut, spanning history and philosophy, collection management policy, user assessment, and selection. Its guidance ranges from &#8230; Continue reading Collection Direction &#8594; The post Collection Direction appeared first on Ame…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "0b3438305b56",
+    "title": "A Time for Renewal",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/a-time-for-renewal/?utm_source=rss&utm_medium=rss&utm_campaign=a-time-for-renewal",
+    "source": "American Libraries",
+    "date": "2026-12-01T13:46:14+00:00",
+    "summary": "The first six months of my tenure as president have prompted me to consider how far ALA has come since our founding in 1876, and how far I have come as a librarian. Like many of our founders and past leaders, I come from Massachusetts. Our first ALA president, Justin Winsor, and mid-20th-century leader Flora &#8230; Continue reading A Time for Renewal &#8594; The post A Time for Renewal appeared first on American Libraries Magazine.",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "21f815863861",
+    "title": "Our Fiscal Road Map",
+    "url": "https://americanlibrariesmagazine.org/2026/12/01/our-fiscal-road-map/?utm_source=rss&utm_medium=rss&utm_campaign=our-fiscal-road-map",
+    "source": "American Libraries",
+    "date": "2026-12-01T13:44:43+00:00",
+    "summary": "By FY2025, those challenges resulted in a $15 million deficit, $10 million of which was structural—that is, the long-term baseline cost of staffing, facilities, and programs. Other factors included overestimates of grants and donations; accounting issues such as outsourcing, misstated and late statements, and old receivables; underinvestment in IT; increased staffing costs; and turnover in &#8230; Continue reading Our Fiscal Road Map &#8594; The post Our Fiscal Road Map appeared first on America…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "a599c67566d2",
+    "title": "Securing the enterprise with AI detection and response",
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-01T13:00:00+00:00",
+    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "9a96ec1d4535",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-01T12:00:00+00:00",
+    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "8e5b05f5bf79",
+    "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+    "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+    "source": "Wired AI",
+    "date": "2026-12-01T11:00:00+00:00",
+    "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "b9da48a799dd",
+    "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+    "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+    "source": "Wired AI",
+    "date": "2026-12-01T11:00:00+00:00",
+    "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "bd0ad0ab0884",
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-01T10:25:16+00:00",
+    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "dc902ab0ee5a",
     "title": "AI has helped crack the No. 1 problem in math. What now?",
     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
