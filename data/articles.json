@@ -1,5 +1,41 @@
 [
   {
+    "id": "a5fd687388c6",
+    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+    "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "source": "Wired AI",
+    "date": "2026-12-03T00:00:00+00:00",
+    "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "5587135a0d71",
+    "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+    "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+    "source": "Wired AI",
+    "date": "2026-12-02T19:38:13+00:00",
+    "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "4c6ba66dbff2",
+    "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+    "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "source": "Wired AI",
+    "date": "2026-12-02T16:53:30+00:00",
+    "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "83fd611255bf",
+    "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+    "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+    "source": "Wired AI",
+    "date": "2026-12-02T11:00:00+00:00",
+    "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "f3352da593e7",
     "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
