@@ -1,5 +1,59 @@
 [
   {
+    "id": "7c6e87c8ffeb",
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-07T18:28:21+00:00",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "c25ee7b06869",
+    "title": "Surfacing Memories of the Early Internet In Our Web Archives",
+    "url": "https://blogs.loc.gov/thesignal/2026/12/surfacing-memories-of-the-early-internet-in-our-web-archives/",
+    "source": "LOC Signal",
+    "date": "2026-12-07T13:00:33+00:00",
+    "summary": "In this guest post by Digital Collection Specialist Amanda Lehman, learn about examples of National Book Festival attendees' early Internet memories found in the Library's web archives.",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "c3e2f9fc7676",
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-07T11:21:08+00:00",
+    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "8d635db13977",
+    "title": "From Infrastructures of Resistance to Infrastructures of Resilience: Data Rescue in 2025/2026",
+    "url": "https://arxiv.org/abs/2612.07187",
+    "source": "arXiv: Digital Libraries",
+    "date": "2026-12-07T05:00:00+00:00",
+    "summary": "arXiv:2612.07187v1 Announce Type: new Abstract: Public data came under threat in 2025/2026, as datasets were modified, deleted, and de-funded. In response, a number of distributed data rescue communities emerged to identify, secure, and advocate for at-risk datasets. This article draws on the results of semi-structured interviews with prominent actors in data rescue communities to explore the practices and characteristics of the sociotechnical infrastructure for data rescue and how it could info…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "c681c061fdd1",
+    "title": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
+    "url": "https://arxiv.org/abs/2612.07483",
+    "source": "arXiv: Digital Libraries",
+    "date": "2026-12-07T05:00:00+00:00",
+    "summary": "arXiv:2612.07483v1 Announce Type: cross Abstract: Many document parsing models are trained on vast amounts of arXiv papers, yet they still tend to drop content, scramble the reading order, and garble formulas and tables when parsing scientific documents. We show that many of these errors are already present in the annotations that prior pipelines derive from the LaTeX sources, and that models fine-tuned on these annotations reproduce them. We therefore propose a more reliable way to obtain such …",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "3237cdd16b5a",
+    "title": "EIDORA: The Embedding Space Explorer for Collection Data",
+    "url": "https://arxiv.org/abs/2612.07877",
+    "source": "arXiv: Digital Libraries",
+    "date": "2026-12-07T05:00:00+00:00",
+    "summary": "arXiv:2612.07877v1 Announce Type: cross Abstract: EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual encodings, allow researchers to investigate patterns and relationships, examine changes across time or other ordered dimensions, and compare alternative representations of the same material. Embedding computation, clustering, and dimensionality reductio…",
+    "category": "Information Retrieval & Search"
+  },
+  {
     "id": "339b21949165",
     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
     "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
