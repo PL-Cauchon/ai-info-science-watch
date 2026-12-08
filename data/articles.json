@@ -1,5 +1,32 @@
 [
   {
+    "id": "aba798d2b850",
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-08T17:00:00+00:00",
+    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "157a272d44b6",
+    "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+    "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+    "source": "Wired AI",
+    "date": "2026-12-08T17:00:00+00:00",
+    "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "0d67eb0e556c",
+    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+    "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "source": "Wired AI",
+    "date": "2026-12-08T08:53:06+00:00",
+    "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "7c6e87c8ffeb",
     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
     "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
