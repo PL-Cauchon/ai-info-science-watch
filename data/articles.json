@@ -1,5 +1,275 @@
 [
   {
+    "id": "c29e0437a52c",
+    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+    "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+    "source": "Wired AI",
+    "date": "2026-12-09T21:00:00+00:00",
+    "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "f83fe81d2e40",
+    "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+    "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+    "source": "Wired AI",
+    "date": "2026-12-09T19:45:00+00:00",
+    "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "b098f669c844",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-09T14:54:05+00:00",
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "967ee173229c",
+    "title": "Fraud prevention as a catalyst for growth",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-09T14:22:13+00:00",
+    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "7e8e166acad0",
+    "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+    "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+    "source": "Wired AI",
+    "date": "2026-12-09T13:00:00+00:00",
+    "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "c4f51f04ca0b",
+    "title": "NIST’s International Cybersecurity and Privacy Engagement Update – Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026",
+    "url": "https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking",
+    "source": "NIST",
+    "date": "2026-12-09T12:00:00+00:00",
+    "summary": "Over the past year, NIST has continued to engage with our international stakeholders to strengthen the implementation of NIST cybersecurity and privacy resources and frameworks to help them improve cybersecurity risk management. We look forward to more opportunities in the next year to increase this collaboration and focus on helping partners implement NIST resources, leverage international standards, and adopt secure technologies. Here are some ways we have worked with stakeholders in governmen…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "d0085e814138",
+    "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
+    "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+    "source": "Wired AI",
+    "date": "2026-12-09T11:45:00+00:00",
+    "summary": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "26effd0cbd1c",
+    "title": "FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape",
+    "url": "https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/",
+    "source": "Future of Privacy Forum",
+    "date": "2026-12-09T10:10:00+00:00",
+    "summary": "After a legislative slowdown in 2025, this year proved to be one of the busiest yet for state privacy law. Twenty-three states now have comprehensive privacy laws on the books, covering nearly half of all Americans, and more than half of those states have already amended their laws. To help make sense of this increasingly [&#8230;]",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "efb4f586bf24",
+    "title": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
+    "url": "https://arxiv.org/abs/2612.11788",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.11788v1 Announce Type: new Abstract: Agentic retrieval-augmented generation (RAG) uses workflows to retrieve and process evidence. However, training RAG policies is computationally expensive, while handcrafting workflows requires repeated case review and validation. Reusing past workflows offers an alternative, but previously effective workflows may become counterproductive under new conditions. We investigate failure modes in RAG workflow reuse and identify three phenomena: Workflow …",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "888bb33d8cb3",
+    "title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
+    "url": "https://arxiv.org/abs/2612.12107",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12107v1 Announce Type: new Abstract: Scaling sequential recommenders through deeper stacks increases computational depth and parameter count together, raising the question of how much independent parameterization is needed to preserve recommendation performance. We introduce RecScale, a framework that combines recursive parameter sharing with depth-specific low-rank specialization, decoupling computational depth from the number of independent encoder blocks. We instantiate RecScale on…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "74b912ce3e17",
+    "title": "OPERA Technical Report",
+    "url": "https://arxiv.org/abs/2612.12810",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12810v1 Announce Type: new Abstract: Industrial recommendation feeds serving tens of millions of daily active users interleave heterogeneous content (product videos, short dramas, live streams, and ads) on one page. Conventional cascades decouple fine ranking from cross-source blending, redundantly re-scoring retained candidates across isolated pipelines while limiting re-ranking to a few dozen items per request. We present OPERA (One-Pass Estimation for Ranking and Allocation of Hete…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "24dae193edcf",
+    "title": "FUSE: From Discrete to Continuous Attribute Unlearning in Recommender Systems",
+    "url": "https://arxiv.org/abs/2612.12929",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12929v1 Announce Type: new Abstract: Recommender systems learn user representations from historical interactions, but these representations may encode sensitive attributes and expose users to attribute inference attacks. Attribute unlearning offers a potential mitigation strategy, but existing methods mainly target discrete attributes and formulate leakage as categorical inference. Our empirical studies show that this discrete view is limited, as adversaries can infer continuous attri…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "390d6ce8705c",
+    "title": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search",
+    "url": "https://arxiv.org/abs/2612.12974",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12974v1 Announce Type: new Abstract: E-commerce search commonly uses multi-stage cascades that optimize query understanding, retrieval, relevance, and ranking with stage-specific objectives, creating objective mismatches and information loss across stages. Generative retrieval offers a more unified alternative through discrete Semantic IDs, but quantizing continuous item embeddings into finite codes can discard fine-grained semantics. Retrieving candidate sets also incurs multi-step a…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "616d984214c3",
+    "title": "Biolab at TREC 2026 RAG Track: Evidence Preparation and Generator Choice After Retrieval",
+    "url": "https://arxiv.org/abs/2612.12984",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12984v1 Announce Type: new Abstract: TREC RAG 2026 asks for long-form answers to persona-rich narratives over whole web documents. Many pipelines prepare the retrieved evidence before generation, for example by extracting claims, but whether such preparation can make up for a weaker generator is not known. Here, with retrieval and reranking fixed, we cross two generators, GPT-5.6 Terra and Gemma 4 31B, with two inputs, the reranked documents and claims extracted from them, and compare…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "8aac0f0c671c",
+    "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
+    "url": "https://arxiv.org/abs/2612.13269",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.13269v1 Announce Type: new Abstract: Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled choices are scarce, a small simulator trained on them alone gets little supervision. A generic LLM can label more scenarios but passes on its behavioral bias, and filtering its labels against real choices needs one real label per checked example. We introduce EvoUSR, which instead spends limited beh…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "e286714efea2",
+    "title": "When the Best Items Disappear First: Availability Bias in Recommender Systems",
+    "url": "https://arxiv.org/abs/2612.13427",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.13427v1 Announce Type: new Abstract: Many digital platforms, such as crowdfunding, job, and housing marketplaces, are demand-depleted, in that the most attractive items draw the most demand and close first. Recommender systems learn by contrasting each chosen item with items sampled from the catalog (i.e., negative sampling), which treats the closed items as if they were rejected by later users. We argue that, when demand decides which items close, this practice penalizes the best ite…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "1f0edf3b88f9",
+    "title": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale",
+    "url": "https://arxiv.org/abs/2612.13449",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.13449v1 Announce Type: new Abstract: We evaluate Noesis, a production deterministic-first retrieval system, on the four regimes where enterprise RAG actually runs: multi-turn conversations, cross-domain synthesis across separately maintained knowledge bases, numerical reasoning over financial documents, and grounded single-shot enterprise work. Current RAG and GraphRAG systems still produce confabulated values at rates exceeding 10% on real enterprise queries. Our headline results: (i…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "b73f1c2dc598",
+    "title": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+    "url": "https://arxiv.org/abs/2612.05667",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.05667v2 Announce Type: cross Abstract: Generative AI chatbot services increasingly answer user prompts by retrieving and synthesising web content, intensifying tensions over the bots that scour the open web. In the absence of other low-barrier technical solutions, the Robots Exclusion Protocol (REP) remains the primary way for web publishers to grant or deny bots access to their content. This voluntary consent system is in crisis, yet prior evidence is largely observational, and to ou…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "2bb878fb5452",
+    "title": "Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval",
+    "url": "https://arxiv.org/abs/2612.11751",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.11751v1 Announce Type: cross Abstract: Legal retrieval systems rerank the candidates of a dense retriever with a cross-encoder, but they usually show the reranker only the opening of each document or a single matching passage. Legal documents are long, and the text that decides relevance, such as the court's reasoning on the point at issue or a clause deep inside a licence, often lies far from the opening. Current rerankers read up to 32K tokens per query-document pair, so the evidenc…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "17c799b44d98",
+    "title": "Permission-Aware Answer Caching for the Agentic Web",
+    "url": "https://arxiv.org/abs/2612.11779",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.11779v1 Announce Type: cross Abstract: Agentic Web systems answer questions by generating text from permissioned knowledge sources shared across organizational boundaries, where users see different content. Caching and reusing generated answers across users who ask similar questions cuts latency and model-invocation cost, but naive semantic caching is unsafe: because the cache keys on question similarity alone, an answer generated from documents one user can read may be served to anot…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "e3097fd9e25c",
+    "title": "Discourse Boundaries Shape Context Retrieval in Language Models",
+    "url": "https://arxiv.org/abs/2612.12193",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12193v1 Announce Type: cross Abstract: How do discourse boundaries influence which information language models retrieve from context? We study punctuation and chat-template delimiters using controlled random-token sequences and natural-language prompts. Across tasks, boundary placement strengthens induction and changes the relative influence of competing context associations. Rather surprisingly, a similar boost occurs whether a discourse boundary is before the cue or before the earli…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "6c0188b9da9f",
+    "title": "Inferring GNSS Spoofing Parameters from Estimator Residual Sequences",
+    "url": "https://arxiv.org/abs/2612.12256",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12256v1 Announce Type: cross Abstract: Estimator residuals are widely used for Global Navigation Satellite Systems spoofing detection and integrity monitoring in autonomous and connected vehicle localization, yet their capacity to support estimation of the parameters governing the underlying spoofing process remains unexplored. This paper formulates parameter recovery as an estimator-induced inverse problem using finite residual trajectories from nonlinear recursive estimators. Recove…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "adc7a80c4021",
+    "title": "ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment",
+    "url": "https://arxiv.org/abs/2612.12286",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12286v1 Announce Type: cross Abstract: Reaction condition recommendation should construct compact, high-value variable subspaces from expanding candidate sets for more efficient experimental search. However, existing methods trained to recover historical conditions or rank predefined candidates struggle to generalize to unseen reagents under sparse comparative supervision, or to effectively model joint reaction-category-reagent dependencies. To address these limitations, we propose Ch…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "a7751a839dca",
+    "title": "Influence Is Not Support: Detect Disagreement, Verify Support in Retrieval-Gated Medical QA",
+    "url": "https://arxiv.org/abs/2612.12552",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12552v1 Announce Type: cross Abstract: Counterfactual retrieval gates admit evidence when it changes a model's answer. We show that this signal measures influence, not support. We asked 500 PubMedQA questions (150 exploratory, 350 held out) with a 17-passage retrieval pool that held the question's source abstract, no abstract, or the abstract of a similar study with a different conclusion. On the held-out questions, gpt-4.1's answer moved on 32-33% of questions in each arm, and paired…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "e9e56efa8a90",
+    "title": "Learning Distance between Mathematical Expressions",
+    "url": "https://arxiv.org/abs/2612.12785",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.12785v1 Announce Type: cross Abstract: For a given query in LaTeX format, retrieval of similar Mathematical Expressions (MEs) involves two steps. In the first step, distances between MEs are computed while the distances are sorted and top 'k' similar expressions are retrieved in the second step. To compute distances, standard string matching algorithms like Longest Common Subsequence (LCS), Levenshtein edit distance etc., have been used in the literature. In this paper, we have presen…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "870299afedd9",
+    "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+    "url": "https://arxiv.org/abs/2612.13444",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.13444v1 Announce Type: cross Abstract: We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views: a mean-pooled single vector for classification, clustering and similarity, and 128-dimensional per-token vectors scored with MaxSim (late interaction) for search. Training has two stages. The first distills Qwen3-Embedding-8B int…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "cbb4b51502dd",
+    "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+    "url": "https://arxiv.org/abs/2612.13650",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2612.13650v1 Announce Type: cross Abstract: Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a comparison one day after each window rejected it every time. Inverse probability of censoring weig…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "eb6f1831c84b",
+    "title": "Semantic Tokens Beat IDs in Large Ranking Models: A Scaling Law Perspective",
+    "url": "https://arxiv.org/abs/2601.22694",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2601.22694v3 Announce Type: replace Abstract: Recent studies on scaling up ranking models have achieved substantial improvement for recommendation systems and search engines. However, most large-scale ranking systems rely on item and query IDs, where each item or query is treated as an independent categorical symbol and mapped to a learned embedding. As items and queries rapidly appear and disappear, these embeddings become difficult to train and maintain. This instability impedes effectiv…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "8154f1d6e6bb",
+    "title": "Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval",
+    "url": "https://arxiv.org/abs/2609.07276",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2609.07276v3 Announce Type: replace Abstract: Dense retrieval for retrieval-augmented generation (RAG) faces a memory bottleneck from storing full-precision document vectors at scale. Standard quantizers such as product quantization (PQ) minimize reconstruction error, an imperfect proxy for ranking; under tight byte budgets, model-aware codes trained directly on the retriever's ranking signal use capacity far more effectively. Making a single binary code's prefixes directly searchable acro…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "ae1650ce0d6f",
+    "title": "IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search",
+    "url": "https://arxiv.org/abs/2611.22788",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-09T05:00:00+00:00",
+    "summary": "arXiv:2611.22788v2 Announce Type: replace Abstract: Personalized generative retrieval in search should jointly satisfy the user's immediate search intent and long-term preference. Recent end-to-end approaches, primarily explored in recommendation, unify item tokenization and sequence generation within a single model, allowing semantic identifiers (SIDs) to be optimized toward the downstream generation objective. However, these methods often treat the query merely as an input feature, without exp…",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "aba798d2b850",
     "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
