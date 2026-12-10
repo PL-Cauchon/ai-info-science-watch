@@ -1,5 +1,68 @@
 [
   {
+    "id": "dd6b45593897",
+    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+    "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+    "source": "Wired AI",
+    "date": "2026-12-10T23:21:20+00:00",
+    "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "82d7d52331d0",
+    "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+    "source": "Wired AI",
+    "date": "2026-12-10T20:31:32+00:00",
+    "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "ce669f95777f",
+    "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+    "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+    "source": "Wired AI",
+    "date": "2026-12-10T18:38:50+00:00",
+    "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "2993029f2892",
+    "title": "Now Available on loc.gov: By the People Comprehensive Transcription Data Package",
+    "url": "https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/",
+    "source": "LOC Signal",
+    "date": "2026-12-10T14:40:03+00:00",
+    "summary": "Did you know that the 'By the People' crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "e1242e393950",
+    "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+    "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+    "source": "Wired AI",
+    "date": "2026-12-10T14:00:00+00:00",
+    "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "6d270b3d2387",
+    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+    "source": "Wired AI",
+    "date": "2026-12-10T08:00:00+00:00",
+    "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "1f21968723fc",
+    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+    "source": "Wired AI",
+    "date": "2026-12-09T22:45:59+00:00",
+    "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "c29e0437a52c",
     "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
     "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
