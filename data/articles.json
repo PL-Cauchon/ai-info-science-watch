@@ -1,5 +1,23 @@
 [
   {
+    "id": "438868b7a10a",
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "source": "Wired AI",
+    "date": "2026-12-12T13:00:00+00:00",
+    "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "a3a5a38c3c24",
+    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "source": "Wired AI",
+    "date": "2026-12-12T10:30:00+00:00",
+    "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "b6eb3b962eac",
     "title": "Why dim software factories are the way forward",
     "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
