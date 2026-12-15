@@ -1,5 +1,77 @@
 [
   {
+    "id": "235ade796111",
+    "title": "Emergent Aging, Caregiving, and AgeTech Data Protection and AI Legislation in 2026",
+    "url": "https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/",
+    "source": "Future of Privacy Forum",
+    "date": "2026-12-14T18:17:19+00:00",
+    "summary": "As the U.S. population ages, federal lawmakers are beginning to explore how policy should respond to the complexities of the modern care economy. While individual legislative proposals often capture headlines, they are better understood as part of an emerging area of bipartisan legislative interest focused on regulating the intersection of health data, consumer technology, and [&#8230;]",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "5daaf1d38cfe",
+    "title": "Legislative Restrictions for Chatbots in Mental Health Treatment Contexts",
+    "url": "https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/",
+    "source": "Future of Privacy Forum",
+    "date": "2026-12-14T18:16:33+00:00",
+    "summary": "This article discusses mental health, self-harm, and suicidal ideation, which may be distressing for some readers. If you or someone you know is struggling, help is available. You can call or text the Suicide &#38; Crisis Lifeline at 988 or visit 988 Lifeline for free, confidential, 24/7 support. The rapid expansion of artificial intelligence (AI) [&#8230;]",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "f87c9385f8d3",
+    "title": "The AI clone economy",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-14T18:07:49+00:00",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "a8221596ddca",
+    "title": "Google Takes on Meta’s Muse With Gemini Agent",
+    "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+    "source": "Wired AI",
+    "date": "2026-12-14T17:01:57+00:00",
+    "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "77486fa447ce",
+    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+    "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+    "source": "Wired AI",
+    "date": "2026-12-14T12:00:00+00:00",
+    "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "f37106d3e278",
+    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+    "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+    "source": "Wired AI",
+    "date": "2026-12-14T11:30:00+00:00",
+    "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "0c97236efba2",
+    "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+    "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+    "source": "Wired AI",
+    "date": "2026-12-14T11:00:00+00:00",
+    "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "8dac99fb3516",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-14T10:00:00+00:00",
+    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "cece2a20a764",
     "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
     "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
