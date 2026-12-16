@@ -1,11 +1,65 @@
 [
   {
+    "id": "c2431685fe9b",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-16T14:00:00+00:00",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "e5d3209b7348",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-16T13:30:00+00:00",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "466db88afb32",
+    "title": "Making data security an advantage in the AI era",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-16T13:00:00+00:00",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "07895c5580e4",
+    "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+    "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+    "source": "Wired AI",
+    "date": "2026-12-16T11:45:00+00:00",
+    "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "466c26b8dc63",
+    "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+    "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+    "source": "Wired AI",
+    "date": "2026-12-16T11:00:00+00:00",
+    "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "ac6d5ce3ea03",
     "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
     "url": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
     "source": "Future of Privacy Forum",
     "date": "2026-12-15T22:10:12+00:00",
     "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been interpreted, tested, and enforced in practice across several jurisdictions in Latin America.&#160; Regulators in Latin America are increasingly shifting focus from basic inquiry into whether covered [&#8230;]",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "961ae7c16079",
+    "title": "The One with the Hard to Say Acronyms: JUMBF, TOML and More Entries Join the Sustainability of Digital Formats",
+    "url": "https://blogs.loc.gov/thesignal/2026/12/jumbf_toml_and_more/",
+    "source": "LOC Signal",
+    "date": "2026-12-15T14:55:41+00:00",
+    "summary": "This post is the 10th in the File Format Friends series and highlights new entries in the Sustainability of Digital Formats resource throughout 2026. These include entries broadly supporting AI-documentation efforts as well as updates to some long time favorites.",
     "category": "AI & Information Sciences"
   },
   {
