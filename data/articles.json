@@ -1,5 +1,59 @@
 [
   {
+    "id": "72f6cb9016f9",
+    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+    "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+    "source": "Wired AI",
+    "date": "2026-12-19T11:00:00+00:00",
+    "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "fd7646f373eb",
+    "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+    "url": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
+    "source": "Future of Privacy Forum",
+    "date": "2026-12-18T19:39:51+00:00",
+    "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards, guest experts looked inside AI agents to trace how data moves through their components and memory. They [&#8230;]",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "aa22b5ac44b6",
+    "title": "New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027",
+    "url": "https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/",
+    "source": "Future of Privacy Forum",
+    "date": "2026-12-18T16:37:38+00:00",
+    "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy Forum (FPF), a global non-profit focused on data protection, AI, and emerging technologies, today released the 2026 version of the annual State of [&#8230;]",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "f1023e593836",
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "source": "Wired AI",
+    "date": "2026-12-18T16:00:00+00:00",
+    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "b7ab94ce5301",
+    "title": "Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act",
+    "url": "https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/",
+    "source": "Future of Privacy Forum",
+    "date": "2026-12-18T14:52:44+00:00",
+    "summary": "The European Commission’s recently proposed EU KIDS Act has brought minor protection to the forefront of digital policy discussions in Brussels. Recognizing that minors face particular risks and challenges when accessing social networking and other digital services, the draft law is aimed at harmonizing the EU’s approach to protecting children in digital spaces.&#160; Following a [&#8230;]",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "05fd250db891",
+    "title": "Demonstrating the Business Value of Privacy",
+    "url": "https://fpf.org/blog/demonstrating-the-business-value-of-privacy/",
+    "source": "Future of Privacy Forum",
+    "date": "2026-12-18T14:14:04+00:00",
+    "summary": "For many privacy, AI, or data governance teams, competition for resources is acute.&#160; FPF’s Privacy Executives Network is filled with highly capable and experienced privacy executives who have contended with this challenge throughout their careers. Earlier this year, FPF convened a series of discussions with this group to look for themes and patterns and identify [&#8230;]",
+    "category": "AI & Information Governance"
+  },
+  {
     "id": "de7814dd6243",
     "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
     "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
