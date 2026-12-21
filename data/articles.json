@@ -1,5 +1,41 @@
 [
   {
+    "id": "03028946afee",
+    "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
+    "url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
+    "source": "Future of Privacy Forum",
+    "date": "2026-12-21T13:45:00+00:00",
+    "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive safety claims, and harms to minors. Regulatory mechanisms for audits, risk assessments, and design requirements appear in laws across all [&#8230;]",
+    "category": "AI & Information Governance"
+  },
+  {
+    "id": "60ea716b43db",
+    "title": "Why People Hate Data Centers This Time Around",
+    "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+    "source": "Wired AI",
+    "date": "2026-12-21T11:00:00+00:00",
+    "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "2733a76b4546",
+    "title": "2026 Was the Year of ‘Too Big to Fire’",
+    "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+    "source": "Wired AI",
+    "date": "2026-12-21T11:00:00+00:00",
+    "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "8b23142fb230",
+    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "source": "Wired AI",
+    "date": "2026-12-21T10:45:00+00:00",
+    "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "77f0aee425cb",
     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
