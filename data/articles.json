@@ -1,5 +1,275 @@
 [
   {
+    "id": "1276c88183ba",
+    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+    "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+    "source": "Wired AI",
+    "date": "2026-12-22T11:00:00+00:00",
+    "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "454545459dca",
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-22T10:00:00+00:00",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "7a25bcefd331",
+    "title": "WIRE: Enriching Knowledge-Aware Recommenders with an Externally Sourced LLM Channel",
+    "url": "https://arxiv.org/abs/2612.31426",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31426v1 Announce Type: new Abstract: An LLM-derived channel is only as informative as the text it was built from. In knowledge-aware recommendation that text is usually drawn from inside the system: the item fields a dataset provides, or the triples of its own knowledge graph. Such a channel adds no fact the system did not already hold, and cannot be built at all where no graph exists. WIRE (Web-sourced Item Representation Enrichment) assembles it from outside instead. Each catalogue …",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "344cafa94361",
+    "title": "Query exposure and ranking fidelity in policy-controlled vector search",
+    "url": "https://arxiv.org/abs/2612.31581",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31581v1 Announce Type: new Abstract: Does visiting fewer storage blocks reduce peak directional query load in proportion to total visits? When each query has one authorized policy, we derive a lower bound on the peak from the query directions within policies and the minimum number of blocks visited. We replayed routes on exhaustive scores in 75 fixed combinations of collection, access policy, encoder and seed. At eight probes the bound exceeded the fraction of visits retained in every…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "5b92227258aa",
+    "title": "TDM Rights Reservations and Third-Party Republication in Common Crawl: An Empirical Study",
+    "url": "https://arxiv.org/abs/2612.31607",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31607v1 Announce Type: new Abstract: Large language models are largely pretrained on text from the online web archive: Common Crawl. Under EU copyright law, publishers may reserve their content from text and data mining by machine-readable means, and robots.txt is one prominent mechanism recognised in the EU Code of Practice for General-Purpose AI Models. Such a file applies only to the host serving it, and whether reserved content reaches the archive through copies on other websites …",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "55ba21194a6e",
+    "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
+    "url": "https://arxiv.org/abs/2612.31845",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31845v1 Announce Type: new Abstract: Graph retrieval-augmented generation (GraphRAG) has emerged as a powerful paradigm for equipping large language models with relational knowledge stored in graphs to support multi-hop reasoning. A central challenge is how to construct these knowledge graphs efficiently. Most methods build the graph upfront, before observing a single user query, incurring substantial costs to extract and store knowledge that subsequent queries may never use. We prese…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "25dab4c960a8",
+    "title": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives",
+    "url": "https://arxiv.org/abs/2612.31943",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.31943v1 Announce Type: new Abstract: Sequential recommender systems use a user's interaction history, such as clicks, views or purchases, to predict what the user will interact with next. They are commonly trained with a softmax that scores the observed next item against every other item in the catalog. For large catalogs containing millions of items, computing this full softmax is very expensive, so these models are usually trained against a small sample of negative items, i.e., othe…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "903109d12c60",
+    "title": "What Passage-Level Judges Cannot See: Outcome Signals for Corpus-Level Questions",
+    "url": "https://arxiv.org/abs/2612.32306",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.32306v1 Announce Type: new Abstract: An analyst who asks why an outcome occurs across a labeled collection, such as why support calls escalate, needs passages that illustrate conditions associated with the outcome. Whether a passage is such evidence depends on a statistic over the whole collection, which no single passage reveals. We study this setting with Cora, a simple probe that estimates a per-chunk outcome signal (topic uplift) once from existing labels and fuses it into any ret…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "1fd5cd0103b5",
+    "title": "Constella: Reducing the Cost of Dense Retrieval on a Frozen Index",
+    "url": "https://arxiv.org/abs/2612.32363",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.32363v1 Announce Type: new Abstract: Replacing an embedding model can require re-encoding the entire corpus. We trained two query encoders for an existing index built with Stella, a 400-million-parameter English embedding model. Constella Nano uses a smaller transformer. Constella Zero produces dense query vectors from a learned lookup table without running a neural network. An application can choose among all three encoders for each request while keeping the same index. On a binary-q…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "25f4f878fcfc",
+    "title": "ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval",
+    "url": "https://arxiv.org/abs/2612.32971",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.32971v1 Announce Type: new Abstract: Vietnamese Legal Information Retrieval (LIR) is challenged by the implicit semantics of statutory provisions and the dense, non-linear topology of cross-references among articles. While Large Language Models (LLMs) demonstrate strong capabilities in semantic reranking, their direct deployment as rigid classifiers or judges frequently induces \"over-reasoning\" hallucinations and catastrophic recall degradation in multi-label scenarios. This paper int…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "3d06e0423046",
+    "title": "JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval",
+    "url": "https://arxiv.org/abs/2612.33328",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.33328v1 Announce Type: new Abstract: Typed decision models predict probability distributions over a specified answer set given an input state and a question. This makes them a natural fit for reranking in information retrieval, where these probabilities can provide relevance scores and candidate preferences. However, suitable ranking formulations and their effectiveness remain underexplored. In this paper, we introduce JevRerank with three formulations: pointwise relevance scoring, pa…",
+    "category": "Information Retrieval & Search"
+  },
+  {
+    "id": "a46975dca212",
+    "title": "Why Closing the Modality Gap Hurts Cross-Modal Retrieval",
+    "url": "https://arxiv.org/abs/2612.33336",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.33336v1 Announce Type: new Abstract: Contrary to prevailing belief, a smaller modality gap is not better for cross-modal retrieval. In fact, closing it substantially hurts performance. At first glance, narrowing it seems natural, since cosine ranking suggests pulling queries toward the target modality strengthens alignment. However, this intuition overlooks the harm of hubness, where generic items dominate top results across unrelated queries. Through an exact cosine decomposition, we…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "4d9da3a21bbb",
+    "title": "A Meta-Prompting Multi-Agent Framework with Self-Media Filtering for Authentic Smart Cultural Tourism Planning",
+    "url": "https://arxiv.org/abs/2612.33505",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.33505v1 Announce Type: new Abstract: Smart cultural tourism demands authentic, dynamic decision support - yet LLMs hallucinate and raw UGC is noisy. To bridge this, we propose a meta-prompting multi-agent framework that filters self-media noise via a lightweight DQC pipeline (32 KB, 0.6 s/post) and coordinates domain-specific knowledge via parallel prompt generation. The end-to-end workflow completes planning in about 1.83 minutes, enabling real-time deployment on edge devices. Evalua…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "5ea866efb36c",
+    "title": "Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system",
+    "url": "https://arxiv.org/abs/2612.33757",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.33757v1 Announce Type: new Abstract: Clinical AI benchmarks, including those for rare-disease gene prioritisation, are often transcribed from published case reports that may already be curated into the knowledge resources the evaluated tools read; this matters even when each publication contributes one case. When several cases share a publication, they are also not independent. We present an evaluation framework that measures this annotation overlap per case and clusters statistical i…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "79b65b68e107",
+    "title": "Beyond the Click Path: Cross-Entry Order Supervision for Conversion Rate Prediction",
+    "url": "https://arxiv.org/abs/2612.33820",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.33820v1 Announce Type: new Abstract: Conversion rate (CVR) prediction is a core signal for ranking and billing in industrial recommenders. Current CVR models are supervised inside the click space, yet on multi-entry platforms a click is not a prerequisite for conversion: a user may skip the exposing entry and still buy the item via search, recommendation, or a detail page. We call such an order a \\emph{cross-entry order}; it reflects genuine purchase intent, but click-space losses tru…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "5119b8c3a0c4",
+    "title": "When Historical Labels Are Still Pending: Auditing Search-Onset Prediction at Feed Impressions",
+    "url": "https://arxiv.org/abs/2612.33828",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.33828v1 Announce Type: new Abstract: Two feed impressions can precede the same search. At the second impression, the first request is already visible, but its final label can reveal the very search we want to predict. We audit this overlap when transferring a search-motivation model from app openings to feed impressions. We hold the observed events fixed and either supply each historical label immediately (event-time access) or withhold it until the outcome is known (resolution-gated …",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "41ef3913de66",
+    "title": "Do RAG pipelines benefit from query-biased snippets?",
+    "url": "https://arxiv.org/abs/2612.33889",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.33889v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) inherits design choices shaped by decades of research into how humans search and consume results. Query-biased snippets are one such design choice: short extractive or abstractive surrogates that let a reader judge relevance without opening the full document. It is unclear whether this benefit transfers to the generator, a large language model (LLM), which can read the full document and yet, in standard RAG, can…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "61b9a1550de5",
+    "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
+    "url": "https://arxiv.org/abs/2612.34002",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34002v1 Announce Type: new Abstract: Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs. However, existing hypergraph-based RAG methods primarily treat hypergraphs as static structural carriers rather than learnable retrieval spaces, making it difficult to dis…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "77a762a24324",
+    "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+    "url": "https://arxiv.org/abs/2612.34037",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34037v1 Announce Type: new Abstract: Long-term LLM agents must reconstruct a user's current state from interaction histories containing information that evolves over time. Although recent memory systems improve memory organization and temporal maintenance, their retrieval mechanisms often continue to prioritize semantic relevance. Consequently, retrieved records may be topically relevant yet have been superseded by later updates. To address these limitations, we propose T-MEM, a versi…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "0b0a9fe29a79",
+    "title": "Old Histories, New Catalogs: Diagnosing Target Reachability in Dormant Recommendation",
+    "url": "https://arxiv.org/abs/2612.34130",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34130v1 Announce Type: new Abstract: Can reweighting similarity and popularity recover missed purchases after a long absence? We compare each purchased item with the full catalog on centroid similarity, density similarity, and popularity. If ten items dominate it, no strictly increasing fusion of these signals can rank it in the top ten. We call such targets blocked and the rest reachable. For shoppers returning after at least a year, 91.91-93.80% of targets are blocked across three H…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "ae47860dffca",
+    "title": "DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation",
+    "url": "https://arxiv.org/abs/2612.34193",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34193v1 Announce Type: new Abstract: A detail that varies little across product descriptions can determine what a user chooses next. Sequential recommenders that compress text embeddings before learning from behavior risk losing such details, especially for rare items with few interactions. We introduce DualSpec, which learns directed item relations before compression. A linear teacher uses the same coefficients to predict the next item and reconstruct the original language embeddings…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "c3f4b58c36f2",
+    "title": "A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark",
+    "url": "https://arxiv.org/abs/2612.34231",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34231v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) over biomedical text must find the right passage and show where it came from. Inspired by hippocampal indexing theory, we built a retrieval system over 13.9M chunks (drug labels, trial records, PubMed, PMC) that combines lexical search, a MeSH-anchored concept graph (2.9M nodes, 8.6M edges), personalized PageRank (PPR) spreading, and weighted rank fusion, and that lists the evidence trail of every answer. We abl…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "4df1b73fa6bf",
+    "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+    "url": "https://arxiv.org/abs/2612.34300",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34300v1 Announce Type: new Abstract: Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders t…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "99f739dac5c0",
+    "title": "MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents",
+    "url": "https://arxiv.org/abs/2612.34311",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34311v1 Announce Type: new Abstract: When a compact user memory discards useful history, improving the downstream recommendation policy cannot directly recover that evidence. We study whether memory facets, instructions about which historical distinctions to retain, are a useful target of recommendation learning. Which historical distinctions are worth preserving depends on the domain, even after matching profile token budget and the total size of banks of domain-specific facets. We i…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "433788f10d87",
+    "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
+    "url": "https://arxiv.org/abs/2612.34367",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34367v1 Announce Type: new Abstract: Generative recommendation with explicit reasoning typically relies on sequence-level reinforcement learning, where a single outcome-level advantage is broadcast to all tokens in a rollout. However, for hierarchical Semantic IDs (SIDs), such coarse-grained supervision can induce conflicting credit signals: incorrect suffix decisions may be reinforced by positive advantages, while correct prefix decisions may be suppressed by negative ones. To addres…",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "cc55a9ee416d",
+    "title": "OUKD: A Reproducible Framework and Web Corpus for Higher Education",
+    "url": "https://arxiv.org/abs/2612.34597",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.34597v1 Announce Type: new Abstract: Higher-education websites contain institutional information that is difficult to reuse systematically because it is distributed across heterogeneous sources. The Open University Knowledge Dataset (OUKD) provides a seed-driven acquisition and processing framework and an empirical corpus derived from Ghanaian higher-education websites. Browser-assisted crawling, HTML extraction, table preservation and exact-text deduplication produced 149,457 unique …",
+    "category": "Libraries & Archives"
+  },
+  {
+    "id": "0fa8f405aaef",
+    "title": "Online Retriever Selection from Large Pools under Partial Feedback",
+    "url": "https://arxiv.org/abs/2612.35104",
+    "source": "arXiv: Information Retrieval",
+    "date": "2026-12-22T05:00:00+00:00",
+    "summary": "arXiv:2612.35104v1 Announce Type: new Abstract: Retrieval-augmented generation depends on the choice of the retriever, and different retrievers work best for different questions. We study online retriever selection from a large pool, where the method runs one retriever for each question and learns only from the feedback of that retriever. This reduces the retrieval work needed during learning because it does not require outcomes for all candidate retrievers on each training question, but it also…",
+    "category": "AI & Knowledge Management"
+  },
+  {
+    "id": "15c463d157b8",
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "source": "Wired AI",
+    "date": "2026-12-21T21:52:38+00:00",
+    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "5d589a2e6ed1",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "source": "MIT Tech Review",
+    "date": "2026-12-21T19:26:41+00:00",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "b785c4cdfba5",
+    "title": "Year in Review 2026",
+    "url": "https://fpf.org/blog/year-in-review-2026/",
+    "source": "Future of Privacy Forum",
+    "date": "2026-12-21T17:59:26+00:00",
+    "summary": "Author: Paige Garvin, FPF Communications Intern In 2026, FPF expanded its work across key areas of data governance, advancing activities across a broad range of issues including artificial intelligence, youth privacy and online safety, AgeTech, cross-border data transfers, and evolving regulatory frameworks. From tracking significant legislative updates across the United States to strengthening its presence [&#8230;]",
+    "category": "AI & Information Governance"
+  },
+  {
     "id": "03028946afee",
     "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
     "url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
