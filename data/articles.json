@@ -1,5 +1,32 @@
 [
   {
+    "id": "2c8fb06d7db2",
+    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "source": "Wired AI",
+    "date": "2026-12-23T10:30:00+00:00",
+    "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "bcee4e2ddf56",
+    "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+    "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+    "source": "Wired AI",
+    "date": "2026-12-23T07:00:00+00:00",
+    "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+    "category": "AI & Information Sciences"
+  },
+  {
+    "id": "670cdb9d59b9",
+    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+    "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "source": "Wired AI",
+    "date": "2026-12-22T18:00:43+00:00",
+    "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+    "category": "AI & Information Sciences"
+  },
+  {
     "id": "1276c88183ba",
     "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
     "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
@@ -16,6 +43,15 @@
     "date": "2026-12-22T10:00:00+00:00",
     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
     "category": "AI & Information Sciences"
+  },
+  {
+    "id": "f5f6b5ac4b88",
+    "title": "Uniting Revolutionary Era Data: How Cross-Agency Collaboration is Fostering AI Innovation",
+    "url": "https://blogs.loc.gov/thesignal/2026/12/uniting-revolutionary-era-data/",
+    "source": "LOC Signal",
+    "date": "2026-12-22T06:18:07+00:00",
+    "summary": "This post was written by Leah Weinryb Grohsgal, Senior Program Advisor to the Director of Digital Strategy at the Library of Congress, and Kelly Revak, Project Specialist, Office of Digital and Innovation in the Smithsonian Institution. In honor of America’s 250th birthday, the Smithsonian Institution and the Library of Congress have been examining how artificial intelligence might uncover new stories in founding era archival materials. The Revolution Crossroads initiative is exploring connectio…",
+    "category": "Libraries & Archives"
   },
   {
     "id": "7a25bcefd331",
